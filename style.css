@@ -11,7 +11,7 @@
             rgba(0, 0, 0, 0.70),
             rgba(0, 0, 0, 0.70)
         ),
-        url("images/hero.jpg");
+        url("./hero.jpg");
 
     background-size: cover;
     background-position: center;
@@ -131,7 +131,7 @@
             rgba(0, 0, 0, 0.70),
             rgba(0, 0, 0, 0.70)
         ),
-        url("./images/apd.jpg");
+        url("./apd.jpg");
 }
 
 /* ALAT PEMADAM */
@@ -141,7 +141,7 @@
             rgba(0, 0, 0, 0.70),
             rgba(0, 0, 0, 0.70)
         ),
-        url("./images/alat-pemadam.jpg");
+        url("./alat-pemadam.jpg");
 }
 
 /* CATEGORY CONTENT */
