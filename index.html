@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FireProtect Store | Online Shop</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand fw-bold" href="#">
+            <span class="text-danger">FIRE</span>PROTECT.
+        </a>
+
+        <!-- TOGGLE BUTTON -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Beranda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#kategori">Kategori</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#produk">Produk</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#tentang">Tentang Kami</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#kontak">Kontak</a>
+                </li>
+
+           
+</ul>
+
+<!-- TOMBOL KERANJANG -->
+<button class="btn btn-outline-light ms-lg-3"
+        onclick="lihatKeranjang()">
+
+    <i class="bi bi-cart3"></i>
+    Keranjang (<span id="jumlahCart">0</span>)
+
+</button>
+
+<!-- TOMBOL BELANJA -->
+<a href="#produk" class="btn btn-danger ms-lg-2">
+    Belanja Sekarang
+</a>
+
+
+        </div>
+
+    </div>
+</nav>
+
+
+    <!-- HERO SECTION -->
+<section class="hero-section">
+
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-label">
+                FIRE SAFETY EQUIPMENT
+            </span>
+
+            <h1>
+                Protect The Forest,
+                <span>Save The Future.</span>
+            </h1>
+
+            <p>
+                Temukan berbagai perlengkapan APD dan
+                peralatan pemadam kebakaran hutan
+                berkualitas untuk mendukung keselamatan
+                dan perlindungan lingkungan.
+            </p>
+
+            <a href="#produk" class="btn btn-danger btn-lg">
+                Jelajahi Produk
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+
+    <!-- KATEGORI PRODUK -->
+<section class="category-section py-5" id="kategori">
+
+    <div class="container">
+
+        <!-- JUDUL -->
+        <div class="section-heading text-center mb-5">
+
+            <span class="section-label">
+                KATEGORI KAMI
+            </span>
+
+            <h2>Temukan Kebutuhan Anda</h2>
+
+            <p>
+                Berbagai perlengkapan keselamatan dan
+                peralatan pemadam kebakaran tersedia di sini.
+            </p>
+
+        </div>
+
+        <!-- CATEGORY CARD -->
+        <div class="row g-4">
+
+            <!-- KATEGORI APD -->
+            <div class="col-md-6">
+
+                <div class="category-card category-apd">
+
+                    <div class="category-content">
+
+                        <span>01</span>
+
+                        <h3>Perlengkapan APD</h3>
+
+                        <p>
+                            Perlengkapan pelindung diri
+                            untuk menjaga keselamatan petugas.
+                        </p>
+
+                        <a href="#produk" class="btn btn-light">
+                            Lihat Produk
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- KATEGORI ALAT PEMADAM -->
+            <div class="col-md-6">
+
+                <div class="category-card category-alat">
+
+                    <div class="category-content">
+
+                        <span>02</span>
+
+                        <h3>Alat Pemadam Hutan</h3>
+
+                        <p>
+                            Peralatan pendukung untuk
+                            penanganan kebakaran hutan.
+                        </p>
+
+                        <a href="#produk" class="btn btn-light">
+                            Lihat Produk
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+    <!-- DAFTAR PRODUK -->
+    <section class="product-section py-5" id="produk">
+
+    <div class="container">
+
+        <!-- JUDUL PRODUK -->
+        <div class="section-heading text-center mb-5">
+
+            <span class="section-label">
+                PRODUK KAMI
+            </span>
+
+            <h2>Produk Unggulan</h2>
+
+            <p>
+                Pilihan perlengkapan APD dan alat pemadam
+                kebakaran untuk kebutuhan Anda.
+            </p>
+
+        </div>
+
+
+<!-- SEARCH DAN FILTER -->
+<div class="product-filter mb-4">
+
+    <div class="row g-3 align-items-center">
+
+        <!-- PENCARIAN -->
+        <div class="col-md-7">
+
+            <input
+                type="text"
+                id="searchProduct"
+                class="form-control"
+                placeholder="Cari nama produk..."
+            >
+
+        </div>
+
+        <!-- FILTER KATEGORI -->
+        <div class="col-md-5">
+
+            <select id="filterCategory" class="form-select">
+
+                <option value="semua">Semua Kategori</option>
+
+                <option value="apd">Perlengkapan APD</option>
+
+                <option value="alat">Alat Pemadam</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+        <!-- DAFTAR PRODUK -->
+        <div class="row g-4">
+
+            <!-- PRODUK 1 -->
+            <div class="col-lg-4 col-md-6 product-item" data-category="apd">
+
+                <div class="product-card">
+
+                    <img src="images/helm.jpg"
+                         alt="Helm Pemadam Kebakaran">
+
+                    <div class="product-info">
+
+                        <span class="product-category">APD</span>
+
+                        <h5>Helm Pemadam Kebakaran</h5>
+
+                        <p>
+                            Helm pelindung kepala untuk
+                            petugas pemadam kebakaran.
+                        </p>
+
+                        <h4>Rp1.299.900</h4>
+
+                     <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(1)">
+    Detail Produk
+</button>
+
+<!-- Tombol Tambah ke Keranjang -->
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(1)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>   
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUK 2 -->
+            <div class="col-lg-4 col-md-6 product-item" data-category="apd">
+
+                <div class="product-card">
+
+                    <img src="images/baju-pemadam.jpg"
+                         alt="Baju Pemadam Kebakaran">
+
+                    <div class="product-info">
+
+                        <span class="product-category">APD</span>
+
+                        <h5>Baju Pemadam Kebakaran</h5>
+
+                        <p>
+                            Pakaian pelindung khusus untuk
+                            petugas pemadam kebakaran.
+                        </p>
+
+                        <h4>Rp3.199.900</h4>
+
+                        <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(2)">
+    Detail Produk
+</button>
+
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(2)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUK 3 -->
+            <div class="col-lg-4 col-md-6 product-item" data-category="alat">
+                <div class="product-card">
+
+                    <img src="images/pompa-gendong.jpg"
+                         alt="Pompa Punggung 20 Liter">
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            ALAT PEMADAM
+                        </span>
+
+                        <h5>Pompa Punggung 20 Liter</h5>
+
+                        <p>
+                            Pompa air gendong untuk membantu
+                            pemadaman awal kebakaran.
+                        </p>
+
+                        <h4>Rp1.599.900</h4>
+
+                        <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(3)">
+    Detail Produk
+</button>
+
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(3)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUK 4 -->
+            <div class="col-lg-4 col-md-6 product-item" data-category="alat">
+                <div class="product-card">
+
+                    <img src="images/apar.jpg"
+                         alt="APAR Powder 6 Kg">
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            ALAT PEMADAM
+                        </span>
+
+                        <h5>APAR Powder 6 Kg</h5>
+
+                        <p>
+                            Alat pemadam api ringan
+                            dengan media dry chemical powder.
+                        </p>
+
+                        <h4>Rp830.550</h4>
+
+                        <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(4)">
+    Detail Produk
+</button>
+
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(4)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUK 5 -->
+           <div class="col-lg-4 col-md-6 product-item" data-category="alat">
+                <div class="product-card">
+
+                    <img src="images/pompa-portable.jpg"
+                         alt="Pompa Kebakaran Portable">
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            ALAT PEMADAM
+                        </span>
+
+                        <h5>Pompa Kebakaran Portable</h5>
+
+                        <p>
+                            Pompa air portable untuk
+                            mendukung operasi pemadaman.
+                        </p>
+
+                        <h4>Rp15.000.000</h4>
+
+                        <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(5)">
+    Detail Produk
+</button>
+
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(5)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUK 6 -->
+            <div class="col-lg-4 col-md-6 product-item"
+     data-category="apd">
+
+                <div class="product-card">
+
+                    <img src="images/baju-tahan-panas.jpg"
+                         alt="Baju Tahan Panas Aluminized">
+
+                    <div class="product-info">
+
+                        <span class="product-category">APD</span>
+
+                        <h5>Baju Tahan Panas Aluminized</h5>
+
+                        <p>
+                            Pakaian pelindung khusus untuk
+                            menghadapi paparan panas.
+                        </p>
+
+                        <h4>Rp13.800.000</h4>
+
+                        <button
+    class="btn btn-outline-danger w-100 mb-2"
+    onclick="lihatDetail(6)">
+    Detail Produk
+</button>
+
+<button
+    class="btn btn-danger w-100 mb-2"
+    onclick="tambahKeranjang(6)">
+    <i class="bi bi-cart-plus"></i>
+    Tambah ke Keranjang
+</button>
+
+<a href="#kontak" class="btn btn-danger w-100">
+    Hubungi Penjual
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+    <!-- TENTANG KAMI -->
+    <section class="about-section py-5" id="tentang">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- GAMBAR -->
+            <div class="col-lg-6">
+
+                <div class="about-image">
+                    <img src="images/tentang.jpg"
+                         alt="Petugas Pemadam Kebakaran Hutan"
+                         class="img-fluid">
+                </div>
+
+            </div>
+
+            <!-- INFORMASI -->
+            <div class="col-lg-6">
+
+                <span class="section-label">
+                    TENTANG KAMI
+                </span>
+
+                <h2 class="about-title">
+                    Melindungi Keselamatan,
+                    Menjaga Kelestarian Hutan.
+                </h2>
+
+                <p class="about-description">
+                    FireProtect Store merupakan toko online
+                    yang menyediakan berbagai perlengkapan
+                    alat pelindung diri dan peralatan pemadam
+                    kebakaran hutan.
+                </p>
+
+                <p class="about-description">
+                    Kami menyediakan berbagai kebutuhan
+                    keselamatan untuk mendukung petugas
+                    pemadam kebakaran dalam menjalankan
+                    tugasnya serta membantu menjaga
+                    kelestarian lingkungan.
+                </p>
+
+                <a href="#produk" class="btn btn-danger mt-3">
+                    Lihat Produk Kami
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+    <!-- KONTAK -->
+    <section class="contact-section py-5" id="kontak">
+
+    <div class="container">
+
+        <div class="contact-box text-center">
+
+            <span class="section-label">
+                HUBUNGI KAMI
+            </span>
+
+            <h2>Butuh Perlengkapan Pemadam Kebakaran?</h2>
+
+            <p>
+                Hubungi kami untuk mendapatkan informasi
+                produk, harga, dan pemesanan perlengkapan
+                keselamatan pemadam kebakaran.
+            </p>
+
+            <a href="https://wa.me/6281364686107"
+               target="_blank"
+               class="btn btn-danger btn-lg">
+
+                Hubungi WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- IDENTITAS TOKO -->
+            <div class="col-lg-5 col-md-6">
+
+                <h4 class="footer-logo">
+                    <span>FIRE</span>PROTECT.
+                </h4>
+
+                <p>
+                    Toko online yang menyediakan berbagai
+                    perlengkapan APD dan peralatan pemadam
+                    kebakaran hutan.
+                </p>
+
+            </div>
+
+            <!-- NAVIGASI -->
+            <div class="col-lg-3 col-md-6">
+
+                <h5>Menu</h5>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#kategori">Kategori</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- INFORMASI -->
+            <div class="col-lg-4 col-md-6">
+
+                <h5>Informasi</h5>
+
+                <p>
+                    <strong>Nama Toko:</strong>
+                    FireProtect Store
+                </p>
+
+                <p>
+                    <strong>Kategori:</strong>
+                    APD & Peralatan Pemadam Kebakaran
+                </p>
+
+                <p>
+                    <strong>Layanan:</strong>
+                    Pemesanan Online
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="text-center footer-bottom">
+
+            <p>
+                © 2026 FireProtect Store.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- MODAL DETAIL PRODUK -->
+<div class="modal fade" id="detailModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Detail Produk
+                </h5>
+
+                <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img id="detailGambar"
+                     src=""
+                     class="img-fluid rounded mb-3"
+                     alt="Detail Produk">
+
+                <h5 id="detailNama" class="fw-bold"></h5>
+
+                <p id="detailKategori"
+                   class="text-danger fw-bold">
+                </p>
+
+                <h4 id="detailHarga"
+                    class="text-danger fw-bold">
+                </h4>
+
+                <p id="detailDeskripsi"
+                   class="text-muted">
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Tutup
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- MODAL KERANJANG -->
+<div class="modal fade" id="modalCart" tabindex="-1">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title fw-bold">
+                    <i class="bi bi-cart3"></i>
+                    Keranjang Belanja
+                </h5>
+
+                <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div id="isiCart">
+                    Keranjang masih kosong.
+                </div>
+
+                <hr>
+
+                <div class="text-end">
+                    <h5>Total Belanja:</h5>
+                    <h4 class="text-danger fw-bold"
+                        id="totalCart">
+                        Rp0
+                    </h4>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Lanjut Belanja
+                </button>
+
+                <button class="btn btn-danger"
+                    onclick="checkout()">
+                    Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript External -->
+    <script src="script.js"></script>
+
+</body>
+</html>
