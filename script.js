@@ -74,7 +74,7 @@ function lihatDetail(id) {
             nama: "Helm Pemadam Kebakaran",
             kategori: "APD",
             harga: "Rp1.299.900",
-            gambar: "images/helm.jpg",
+            gambar: "./helm.jpg",
             deskripsi: "Helm pelindung kepala untuk petugas pemadam kebakaran."
         },
         {
@@ -82,7 +82,7 @@ function lihatDetail(id) {
             nama: "Baju Pemadam Kebakaran",
             kategori: "APD",
             harga: "Rp3.199.900",
-            gambar: "images/baju-pemadam.jpg",
+            gambar: "./baju-pemadam.jpg",
             deskripsi: "Pakaian pelindung khusus untuk petugas pemadam kebakaran."
         },
         {
@@ -90,7 +90,7 @@ function lihatDetail(id) {
             nama: "Pompa Punggung 20 Liter",
             kategori: "Alat Pemadam",
             harga: "Rp1.599.900",
-            gambar: "images/pompa-gendong.jpg",
+            gambar: "./pompa-gendong.jpg",
             deskripsi: "Pompa air gendong untuk membantu pemadaman awal kebakaran."
         },
         {
@@ -98,7 +98,7 @@ function lihatDetail(id) {
             nama: "APAR Powder 6 Kg",
             kategori: "Alat Pemadam",
             harga: "Rp830.550",
-            gambar: "images/apar.jpg",
+            gambar: "./apar.jpg",
             deskripsi: "Alat pemadam api ringan dengan media dry chemical powder."
         },
         {
@@ -106,7 +106,7 @@ function lihatDetail(id) {
             nama: "Pompa Kebakaran Portable",
             kategori: "Alat Pemadam",
             harga: "Rp15.000.000",
-            gambar: "images/pompa-portable.jpg",
+            gambar: "./pompa-portable.jpg",
             deskripsi: "Pompa air portable untuk mendukung operasi pemadaman."
         },
         {
@@ -114,7 +114,7 @@ function lihatDetail(id) {
             nama: "Baju Tahan Panas Aluminized",
             kategori: "APD",
             harga: "Rp13.800.000",
-            gambar: "images/baju-tahan-panas.jpg",
+            gambar: "./baju-tahan-panas.jpg",
             deskripsi: "Pakaian pelindung khusus untuk menghadapi paparan panas."
         }
     ];
@@ -152,37 +152,37 @@ const cartProducts = [
         id: 1,
         nama: "Helm Pemadam Kebakaran",
         harga: 1299900,
-        gambar: "images/helm.jpg"
+        gambar: "./helm.jpg"
     },
     {
         id: 2,
         nama: "Baju Pemadam Kebakaran",
         harga: 3199900,
-        gambar: "images/baju-pemadam.jpg"
+        gambar: "./baju-pemadam.jpg"
     },
     {
         id: 3,
         nama: "Pompa Punggung 20 Liter",
         harga: 1599900,
-        gambar: "images/pompa-gendong.jpg"
+        gambar: "./pompa-gendong.jpg"
     },
     {
         id: 4,
         nama: "APAR Powder 6 Kg",
         harga: 830550,
-        gambar: "images/apar.jpg"
+        gambar: "./apar.jpg"
     },
     {
         id: 5,
         nama: "Pompa Kebakaran Portable",
         harga: 15000000,
-        gambar: "images/pompa-portable.jpg"
+        gambar: "./pompa-portable.jpg"
     },
     {
         id: 6,
         nama: "Baju Tahan Panas Aluminized",
         harga: 13800000,
-        gambar: "images/baju-tahan-panas.jpg"
+        gambar: "./baju-tahan-panas.jpg"
     }
 ];
 
